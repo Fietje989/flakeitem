@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.fakeitem.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["HandItemMixin", "SlotMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

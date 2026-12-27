@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "fakeitem",
+  "version": "1.0.0",
+  "name": "Fake Item (nur Optik)",
+  "environment": "client",
+  "entrypoints": { "client": ["de.fakeitem.FakeItemClient"] },
+  "mixins": ["fakeitem.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}
